@@ -1,0 +1,4 @@
+Preliminary model diagnostics — not a design approval.
+- Large rotor relative-flow turning: assess diffusion and loss.
+- High work coefficient for a preliminary single-stage design: review loading.
+- Mean-line reaction estimate is outside 0-1: review velocity triangles/sign convention.
