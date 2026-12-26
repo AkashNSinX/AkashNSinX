@@ -1,0 +1,26 @@
+{
+  "purpose": "Generic demonstration values only; not representative of any named engine.",
+  "core_airflow_kg_s": 20.0,
+  "bypass_ratio": 3.0,
+  "altitude_m": 0.0,
+  "flight_mach": 0.0,
+  "turbine_inlet_temperature_K": 1450.0,
+  "compressor_isentropic_efficiency": 0.88,
+  "turbine_isentropic_efficiency": 0.9,
+  "burner_efficiency": 0.99,
+  "mechanical_efficiency": 0.99,
+  "burner_total_pressure_ratio": 0.95,
+  "fuel_lower_heating_value_J_kg": 43000000,
+  "two_spool_component_pressure_ratios": {
+    "fan": 1.5,
+    "LPC": 2.0,
+    "HPC": 8.0
+  },
+  "three_spool_component_pressure_ratios": {
+    "fan": 1.5,
+    "LPC": 2.0,
+    "IPC": 2.5,
+    "HPC": 4.0
+  },
+  "note": "Pressure ratios are illustrative and selected for a simple comparison, not optimized or validated."
+}
