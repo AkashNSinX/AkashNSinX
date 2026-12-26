@@ -52,7 +52,7 @@ See my [portfolio](https://AkashNSinX.github.io) for project details and updates
 
 ## Connect
 
-- GitHub: https://github.com/AkashNSinX
+- GitHub: https://AkashNSinX.github.io
 - LinkedIn: https://www.linkedin.com/in/akash-singh-802919229
 - Email: akash.mec17@nituk.ac.in
 
